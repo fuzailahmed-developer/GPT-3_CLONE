@@ -1,0 +1,60 @@
+.what_gpt3_features_container {
+    background-image: url('../../assets/blur-02.png');
+    background-position: 0% 70%;
+    background-repeat: no-repeat;
+    background-size: 500px;
+}
+
+.what_gpt3_features_left {
+    h1 {
+        font-size: 34px;
+        font-weight: 800;
+        line-height: 45px;
+        font-family: var(--font-family);
+        max-width: 600px;
+    }
+
+    p {
+        color: #FF8A71;
+        font-weight: 500;
+        font-family: var(--font-family);
+        margin-top: 34px;
+    }
+}
+
+.what_gpt3_features {
+    display: flex;
+    gap: 40px;
+}
+
+.what_gpt3_features_right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media screen and (max-width:1050px) {
+    .what_gpt3_features {
+        flex-direction: column;
+    }
+
+    .what_gpt3_features_container {
+        background-position: 0% 0%;
+        background-size: 300px;
+    }
+
+    .what_gpt3_features_left {
+        h1 {
+            font-size: 30px;
+            line-height: normal;
+        }
+    }
+}
+@media screen and (max-width:1050px) {
+
+    .what_gpt3_features_left {
+        h1 {
+            font-size: 26px;
+        }
+    }
+}

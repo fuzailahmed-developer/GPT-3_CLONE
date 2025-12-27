@@ -1,0 +1,63 @@
+.gpt3_feature_container_row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.gpt3_feature_container_row div:first-child{
+    flex-shrink: 0;
+}
+
+.gpt3_feature_container_column {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.gpt3_feature_container_column p {
+    margin-top: auto;
+}
+
+.gpt3_feature_line_contaienr {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.gpt3_feature_line_contaienr h3 {
+    font-weight: 800;
+    font-size: 24px;
+    font-family: var(--font-family);
+    color: #fff;
+}
+
+.gpt3_feature_line {
+    width: 37px;
+    height: 3px;
+    background: linear-gradient(to right, #AE67FA, #F49867);
+}
+
+.gpt3_feature_container_column p,
+.gpt3_feature_container_row p {
+    max-width: 700px;
+    font-family: var(--font-family);
+    color: var(--color-text);
+    font-weight: 500;
+    line-height: 30px;
+}
+
+
+@media screen and (max-width:1050px) {
+    .gpt3_feature_container_row{
+        flex-direction: column;
+    }
+    .gpt3_feature_line_contaienr h3{
+        font-size: 22px;
+    }
+}
+@media screen and (max-width:550px) {
+    .gpt3_feature_line_contaienr h3{
+        font-size: 18px;
+    }
+}

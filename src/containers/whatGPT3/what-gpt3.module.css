@@ -1,0 +1,63 @@
+.gpt3_what_gpt3 {
+    background-color: #042C54;
+    background-image: url('/src/assets/Ellipse39.svg'),
+                      url('/src/assets/Ellipse40.svg');
+    background-repeat: no-repeat;
+    background-position: bottom right, top left;
+}
+
+.gpt3_what_gpt3_feature {
+    display: flex;
+    flex-direction: column;
+}
+
+.gpt3_what_gpt3_heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 4rem 0 4rem;
+}
+
+.gpt3_what_gpt3_heading h1 {
+    font-weight: 800;
+    font-size: 34px;
+    line-height: 45px;
+    width: max(39%, 350px);
+    font-family: var(--font-family);
+}
+
+.gpt3_what_gpt3_heading p {
+    color: #FF8A71;
+    font-weight: 500;
+    font-family: var(--font-family);
+}
+
+.gpt3_what_gpt3_feature_container {
+    display: flex;
+    gap: 2rem;
+    align-items: stretch;
+    flex-wrap: wrap;
+}
+
+.feature_wrapper {
+    flex: 1;
+    display: flex;
+}
+
+@media screen and (max-width:1050px) {
+    .gpt3_what_gpt3_heading{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .gpt3_what_gpt3_heading h1{
+        width: 100%;
+        font-size: 28px;
+        line-height: 37px;
+    }
+}
+
+@media screen and (max-width:550px) {
+    .gpt3_what_gpt3_feature_container{
+        flex-direction: column;
+    }
+}

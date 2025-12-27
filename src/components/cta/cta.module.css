@@ -1,0 +1,57 @@
+.gpt3_cta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5rem;
+    background: linear-gradient(to right, #AE67FA, #F49867);
+    border-radius: 10.72px;
+}
+
+.gpt3_cta_left {
+    p {
+        font-size: 12px;
+        font-family: var(--font-family);
+        color: #0E0E0E;
+        font-weight: 500;
+        margin-bottom: 10px;
+    }
+
+    h3 {
+        font-size: 24px;
+        font-weight: 800;
+        font-family: var(--font-family);
+    }
+}
+
+.gpt3_cta_right button {
+    padding: 12.59px 41.87px 12.59px 45.26px;
+    background-color: #000000;
+    color: #fff;
+    border-radius: 40px;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: var(--font-family);
+    cursor: pointer;
+}
+
+@media screen and (max-width:1050px) {
+    .gpt3_cta {
+        flex-direction: column;
+        align-items: flex-start;
+        row-gap: 40px;
+        padding: 3rem;
+    }
+}
+
+@media screen and (max-width:550px) {
+    .gpt3_cta {
+        padding: 2rem;
+    }
+
+    .gpt3_cta_right button {
+        padding: 10px 30px;
+        font-size: 16px;
+        font-weight: 500;
+    }
+}

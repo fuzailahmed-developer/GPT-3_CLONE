@@ -1,0 +1,88 @@
+.gpt3_footer_top {
+    max-width: 80%;
+    margin-inline: auto;
+    text-align: center;
+    padding-block: 5rem;
+
+    h3 {
+        font-size: clamp(28px, 4vw, 62px);
+        line-height: clamp(36px, 5vw, 75px);
+        font-family: var(--font-family);
+        font-weight: 800;
+        margin-bottom: clamp(1.5rem, 3vw, 3rem);
+    }
+
+    button {
+        padding: 20px 40px;
+        border-radius: 5px;
+        background-color: transparent;
+        color: white;
+        border: 1px solid #FFF;
+        word-spacing: 2px;
+    }
+}
+
+.gpt3_footer_container {
+    background-color: #031B34;
+    color: #fff;
+    padding-bottom: 0;
+}
+
+.gpt3_footer_bottom_top {
+    display: flex;
+    padding-top: 5rem;
+    flex-wrap: wrap;
+    gap: 30px;
+
+    p {
+        margin-top: 20px;
+        font-size: 14px;
+        font-family: var(--font-family);
+    }
+
+    li {
+        list-style: none;
+        font-family: var(--font-family);
+        cursor: pointer;
+    }
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        h4 {
+            margin-bottom: 10px;
+            font-size: 20px;
+            font-family: var(--font-family);
+        }
+    }
+}
+
+.gpt3_footer_bottom_top>* {
+    flex: 1;
+    flex-basis: 260px;
+}
+
+.gpt3_footer_bottom_bottom p {
+    text-align: center;
+    font-size: 14px;
+    font-family: var(--font-family);
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+}
+
+
+@media screen and (max-width:550px) {
+    .gpt3_footer_bottom_top{
+        padding-top: 0;
+    }
+    .gpt3_footer_top button{
+        padding: 10px 25px;
+        font-size: 14px;
+    }
+    .gpt3_footer_top{
+        padding-top: 0;
+        padding-bottom: 3rem;
+    }
+}
